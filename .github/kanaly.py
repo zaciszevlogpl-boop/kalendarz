@@ -18,6 +18,8 @@ import html, json, os, re, sys, urllib.error, urllib.request
 KANALY = [
     {"klucz": "janusz", "id": "UCwTQRRDyyPe9Mt5hwH0U8Pw", "ile": 3},
     {"klucz": "afirmacje", "id": "UCBFnoYXFZQW7WuvoUJEVTdg", "ile": 3},
+    # 22.11 zakładka „Zanim uwierzysz” (kanał z badaniami; przed 21.11 były tam składanki muzyczne)
+    {"klucz": "zanim", "id": "UCUMPgyZbahLRpbwVC9Xf__Q", "ile": 6, "od": "2026-11-21", "caps_na_zdanie": True},
 ]
 LIVE = "https://www.zaciszevlog.pl/kanaly.json"
 UA = {"User-Agent": "Mozilla/5.0 (zaciszevlog.pl)"}
@@ -51,15 +53,15 @@ def kod(url):
         return 0
 
 
-def zdanie(t):
+def zdanie(t, wymus=False):
     """„KAWA NA WYNOS 5 RAZY… ZŁ” → „Kawa na wynos 5 razy… zł”; tytuły pisane normalnie zostają bez zmian."""
     duze = sum(c.isupper() for c in t)
     male = sum(c.islower() for c in t)
-    if duze < 2 * max(male, 1):
+    if not wymus and duze < 2 * max(male, 1):
         return t
     def slowo(m):
         w = m.group(0)
-        if w in SKROTY:
+        if w in SKROTY or (wymus and not w.isupper()):
             return w
         return NAZWY.get(w, w.lower())
     t = re.sub(f"[{LITERY}]+", slowo, t)
@@ -67,14 +69,14 @@ def zdanie(t):
     return re.sub(rf"(^|[.!?]\s+)([{LITERY}])", lambda m: m.group(1) + m.group(2).upper(), t)
 
 
-def tytul(surowy, jezyk="pl"):
+def tytul(surowy, jezyk="pl", wymus=False):
     """„💛 GDY BUDZISZ SIĘ JUŻ ZMĘCZONA ☀️ 51 MINUT…” → „Gdy budzisz się już zmęczona”.
     Część przed pierwszą emotką / „|” / hasztagiem. ES i DE zostają jak w YouTube (niemieckie rzeczowniki)."""
     t = html.unescape(surowy).strip()
     t = EMOJI.sub(lambda m: "\x00", t).strip("\x00 ")
     t = re.split(r"\x00|\s\|\s|\s#", t)[0]
     t = re.sub(r"#\S+", "", t).strip(" |,")
-    return zdanie(t) if jezyk == "pl" else t
+    return zdanie(t, wymus) if jezyk == "pl" else t
 
 
 def wpisy(xml):
@@ -98,7 +100,7 @@ def filmy(k):
             continue
         if sprawdz_shorty and kod(f"https://www.youtube.com/shorts/{vid}") == 200:
             continue
-        t = tytul(surowy, k.get("jezyk", "pl"))
+        t = tytul(surowy, k.get("jezyk", "pl"), k.get("caps_na_zdanie", False))
         if not t:
             continue
         img = f"https://i.ytimg.com/vi/{vid}/maxresdefault.jpg"

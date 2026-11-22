@@ -1,5 +1,21 @@
 [
  {
+  "id": "-QKQOovWoyk",
+  "tytul": "Czy da się odespać w weekend?",
+  "pod": "społeczny jetlag, czyli czemu poniedziałek boli",
+  "typ": "Pogadanka",
+  "data": "20.11",
+  "img": "https://i.ytimg.com/vi/-QKQOovWoyk/maxresdefault.jpg"
+ },
+ {
+  "id": "fmZMSoPeX-4",
+  "tytul": "Co masz na dnie zamrażarki?",
+  "pod": "odgracanie, ozdoby świąteczne i bieżnia pod biurkiem",
+  "typ": "Vlog",
+  "data": "18.11",
+  "img": "https://i.ytimg.com/vi/fmZMSoPeX-4/maxresdefault.jpg"
+ },
+ {
   "id": "vhXqVzNkiF0",
   "tytul": "Odgracanie bez sentymentów?",
   "pod": "pamiątki z dzieciństwa, Hannah Montana, Witch i krem z dyni",
@@ -30,21 +46,5 @@
   "typ": "Vlog",
   "data": "04.11",
   "img": "https://i.ytimg.com/vi/qyc7kn2Zj6o/maxresdefault.jpg"
- },
- {
-  "id": "NBgE98TndKc",
-  "tytul": "Nigdy nie jest za późno, żeby zacząć",
-  "pod": "trzy lata odkładałam jedną małą rzecz",
-  "typ": "Pogadanka",
-  "data": "29.10",
-  "img": "https://i.ytimg.com/vi/NBgE98TndKc/maxresdefault.jpg"
- },
- {
-  "id": "GSjpCvix1Rw",
-  "tytul": "Ile kroków dziennie naprawdę wystarczy?",
-  "pod": "skąd się wzięło 10 000",
-  "typ": "Pogadanka",
-  "data": "25.10",
-  "img": "https://i.ytimg.com/vi/GSjpCvix1Rw/maxresdefault.jpg"
  }
 ]
