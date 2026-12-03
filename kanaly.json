@@ -1,22 +1,27 @@
 {
  "janusz": [
   {
+   "id": "Pbp6TFgBBPo",
+   "tytul": "Inflacja: co to jest i jak ze słoika zniknęło 3 000 zł? Vlogmas 7",
+   "img": "https://i.ytimg.com/vi/Pbp6TFgBBPo/maxresdefault.jpg"
+  },
+  {
+   "id": "gLgWPen-QOk",
+   "tytul": "Jak zrobić budżet domowy w 15 minut (bez excela)? Vlogmas 2",
+   "img": "https://i.ytimg.com/vi/gLgWPen-QOk/maxresdefault.jpg"
+  },
+  {
    "id": "H5tioV-cLfo",
    "tytul": "Gdzie znikają twoje pieniądze? Vlogmas 1",
    "img": "https://i.ytimg.com/vi/H5tioV-cLfo/maxresdefault.jpg"
-  },
-  {
-   "id": "Q5cSm8ja8Ew",
-   "tytul": "Prezenty bez długu: jak ustalić limit, zanim wejdziesz do sklepu? Vlogmas 6",
-   "img": "https://i.ytimg.com/vi/Q5cSm8ja8Ew/maxresdefault.jpg"
-  },
-  {
-   "id": "Gt8TL7lNgUQ",
-   "tytul": "Finanse w związku: wspólne konto czy osobne i kto ile wpłaca? Vlogmas 5",
-   "img": "https://i.ytimg.com/vi/Gt8TL7lNgUQ/maxresdefault.jpg"
   }
  ],
  "afirmacje": [
+  {
+   "id": "eB11Nh97DTM",
+   "tytul": "Włącz to, gdy porównujesz swoje święta z cudzymi",
+   "img": "https://i.ytimg.com/vi/eB11Nh97DTM/maxresdefault.jpg"
+  },
   {
    "id": "caLKAc1iqeI",
    "tytul": "A gdybyś na święta nie musiała nikogo udawać?",
@@ -26,14 +31,19 @@
    "id": "DwYQRqs58C4",
    "tytul": "To wyciszy przedświąteczny pośpiech",
    "img": "https://i.ytimg.com/vi/DwYQRqs58C4/maxresdefault.jpg"
-  },
-  {
-   "id": "q8HRy1We9YY",
-   "tytul": "Włącz to przed trudną rozmową",
-   "img": "https://i.ytimg.com/vi/q8HRy1We9YY/maxresdefault.jpg"
   }
  ],
  "zanim": [
+  {
+   "id": "OcCoTMbMoa4",
+   "tytul": "Czy odkładanie to lenistwo? Co mówią badania o prokrastynacji",
+   "img": "https://i.ytimg.com/vi/OcCoTMbMoa4/maxresdefault.jpg"
+  },
+  {
+   "id": "siYdEYtfghU",
+   "tytul": "Wszyscy dostali ten sam opis. Czemu 34 na 39 osób uznało, że to o nich?",
+   "img": "https://i.ytimg.com/vi/siYdEYtfghU/maxresdefault.jpg"
+  },
   {
    "id": "z4lhTCasSuk",
    "tytul": "Wszyscy idą tam tylko po sławę? Policzyłam 353 komentarze",
@@ -53,16 +63,6 @@
    "id": "Mnk_RGL3uGE",
    "tytul": "Taniec z gwiazdami finał 2026: czy zwycięzcę da się przewidzieć? Sprawdzam w badaniach",
    "img": "https://i.ytimg.com/vi/Mnk_RGL3uGE/maxresdefault.jpg"
-  },
-  {
-   "id": "NfWOi5_IKBs",
-   "tytul": "Hotel paradise i kula za 200 tysięcy: dlaczego tak szybko wiemy, kto zawinił? Sprawdzam badania",
-   "img": "https://i.ytimg.com/vi/NfWOi5_IKBs/maxresdefault.jpg"
-  },
-  {
-   "id": "pzy_idXkirs",
-   "tytul": "Kochaj albo wróć: dlaczego cała Polska ocenia Margaretę i Mohameda? Sprawdzam badania",
-   "img": "https://i.ytimg.com/vi/pzy_idXkirs/maxresdefault.jpg"
   }
  ]
 }
